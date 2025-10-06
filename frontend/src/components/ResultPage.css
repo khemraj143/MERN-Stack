@@ -1,0 +1,50 @@
+.result-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.result-page h1 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 0;
+}
+
+.score {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.results-container {
+  text-align: left;
+}
+
+.question-result {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border-radius: 5px;
+}
+
+.question-result.correct {
+  background-color: #dff0d8;
+  border: 1px solid #d6e9c6;
+}
+
+.question-result.incorrect {
+  background-color: #f2dede;
+  border: 1px solid #ebccd1;
+}
+
+.question-result h3 {
+  margin-top: 0;
+}
+
+.question-result ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.question-result li.correct-option {
+  font-weight: bold;
+  color: #3c763d;
+}
